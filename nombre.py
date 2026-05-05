@@ -1,1 +1,0 @@
-print("Hola soy Arturo Figueroa Chino")
